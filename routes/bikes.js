@@ -1,9 +1,10 @@
 var express = require('express');
 var router = express.Router();
 var Bike = require('../models/bike').Bike;
+var checkAuth = require("../middlewares/checkAuth.js");
 
 /* Страница велосипедов */
-router.get("/:nick", async function(req, res, next) {
+router.get("/:nick", checkAuth, async function(req, res, next) {
   try {
     var bikes = await Bike.find({nick: req.params.nick});
     console.log(bikes)
