@@ -2,16 +2,13 @@ const mongoose = require('mongoose');
 mongoose.connect('mongodb://127.0.0.1:27017/testMongoose2025');
 
 
-var schema = mongoose.Schema({ name: String })
+var Bike = require('./models/bike.js').Bike
 
 
-schema.methods.ring = function(){
-    console.log(this.name + " звякнул звонком")
-}
+var bike = new Bike({
+      title: "Горный велосипед",
+      nick: "mountain",
+})
 
 
-const Bike = mongoose.model('Bike', schema);
-
-
-const bike = new Bike({ name: 'Stels' });
-bike.save().then(() => bike.ring());
+bike.save();
