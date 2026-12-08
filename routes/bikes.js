@@ -2,11 +2,6 @@ var express = require('express');
 var router = express.Router();
 var Bike = require('../models/bike').Bike;
 
-/* GET bikes listing. */
-router.get('/', function(req, res, next) {
-    res.send('Новый маршрутизатор, для маршрутов, начинающихся с bikes');
-});
-
 /* Страница велосипедов */
 router.get("/:nick", async function(req, res, next) {
   try {
