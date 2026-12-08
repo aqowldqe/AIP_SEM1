@@ -3,7 +3,7 @@ var router = express.Router();
 
 /* GET home page. */
 router.get('/', function(req, res, next) {
-  res.render('index', { title: 'Велогараж' });
+  res.cookie('greeting', 'Hi!!!').render('index', { title: 'Велогараж' });
 });
 
 module.exports = router;
