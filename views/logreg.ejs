@@ -3,14 +3,14 @@
 <div class="container">
   <h1>Регистрация и вход</h1>
   <p>Введите имя пользователя и пароль, если такого пользователя нет, то он будет создан.</p>
-  <form style="max-width: 480px">
+  <form action="/logreg" method="post" style="max-width: 480px">
     <div class="mb-3">
       <label class="form-label">Имя</label>
-      <input class="form-control" type="text" placeholder="Введите имя"/>
+      <input class="form-control" type="text" placeholder="Введите имя" name="username"/>
     </div>
     <div class="mb-3">
       <label class="form-label">Пароль</label>
-      <input class="form-control" type="password" placeholder="Введите пароль"/>
+      <input class="form-control" type="password" placeholder="Введите пароль" name="password"/>
     </div>
     <div class="mb-3">
       <input class="btn btn-primary" type="submit" value="Войти"/>
